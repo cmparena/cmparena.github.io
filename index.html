@@ -1,65 +1,154 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="luxury">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CompArena — AI Tool Comparisons, Head-to-Head in 2026</title>
 <meta name="description" content="CompArena compares AI video, avatar and voice tools side by side. Real pricing, free-plan limits, and honest verdicts to help you choose fast.">
 <link rel="canonical" href="https://cmparena.github.io/">
-<link rel="stylesheet" href="/css/style.css">
+<meta property="og:title" content="CompArena — AI Tool Comparisons, Head-to-Head in 2026">
+<meta property="og:description" content="Side-by-side pricing, real free-plan limits and honest hands-on notes on AI video, avatar and voice tools.">
+<meta property="og:url" content="https://cmparena.github.io/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#09090b">
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<!-- DaisyUI 5 (compiled CSS) + Tailwind Play CDN -->
+<link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: { extend: { fontFamily: { sans: ['Inter', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'sans-serif'] } } }
+  }
+</script>
 </head>
-<body>
-<header>
-  <div class="container">
-    <a class="brand" href="/"><span class="logo">⚔️</span> CompArena</a>
-    <nav>
-      <a href="/">Home</a>
-      <a href="/articles/synthesia-vs-heygen-vs-d-id.html">Avatar Tools</a>
-      <a href="/sitemap.xml">Sitemap</a>
-    </nav>
-  </div>
+<body class="min-h-screen font-sans antialiased">
+
+<header class="sticky top-0 z-50 border-b border-base-300/50 bg-base-100/85 backdrop-blur">
+  <nav class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
+    <a href="/" class="flex items-center gap-2.5 text-lg font-extrabold tracking-tight">
+      <span class="grid h-9 w-9 place-items-center rounded-xl bg-primary text-xl text-base-100 shadow-lg shadow-primary/20">⚔️</span>
+      <span>CompArena</span>
+    </a>
+    <div class="flex items-center gap-1 text-sm font-medium">
+      <a href="/" class="btn btn-ghost btn-sm">Home</a>
+      <a href="/articles/synthesia-vs-heygen-vs-d-id.html" class="btn btn-ghost btn-sm">Avatar Tools</a>
+      <a href="/sitemap.xml" class="btn btn-ghost btn-sm">Sitemap</a>
+    </div>
+  </nav>
 </header>
 
-<main class="container">
-  <section class="hero">
-    <h1>AI Tools, Compared So You Don't Waste a Month of Trials</h1>
-    <p>Side-by-side pricing, real free-plan limits and honest hands-on notes.
-       Pick the right AI video, avatar and voice tool — in minutes, not weekends.</p>
+<main class="mx-auto max-w-6xl px-4">
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden pb-10 pt-16 text-center sm:pt-24">
+    <div class="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
+      <div class="absolute left-1/2 top-[-120px] h-[420px] w-[720px] -translate-x-1/2 rounded-full bg-primary/15 blur-[130px]"></div>
+      <div class="absolute bottom-0 left-[-120px] h-[260px] w-[380px] rounded-full bg-secondary/10 blur-[110px]"></div>
+    </div>
+
+    <span class="badge badge-outline badge-lg mb-6 px-4">2026 edition · Updated monthly</span>
+    <h1 class="mx-auto max-w-3xl text-4xl font-extrabold leading-[1.15] tracking-tight sm:text-6xl">
+      AI Tools, Compared
+      <span class="mt-2 block bg-gradient-to-r from-amber-200 via-yellow-400 to-amber-600 bg-clip-text text-transparent drop-shadow-sm">
+        So You Don't Waste
+      </span>
+      a Month of Trials
+    </h1>
+    <p class="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-base-content/70">
+      Side-by-side pricing, real free-plan limits and honest hands-on notes.
+      Pick the right AI video, avatar and voice tool — in minutes, not weekends.
+    </p>
+    <div class="mt-9 flex flex-wrap items-center justify-center gap-3">
+      <a href="#latest" class="btn btn-primary btn-lg">Browse comparisons</a>
+      <a href="/articles/synthesia-vs-heygen-vs-d-id.html" class="btn btn-outline btn-lg">Read the first review</a>
+    </div>
   </section>
 
-  <section>
-    <h2>Latest Comparisons</h2>
-    <article class="card">
-      <h3><a href="/articles/synthesia-vs-heygen-vs-d-id.html">
-        Synthesia vs HeyGen vs D-ID: Which AI Avatar Tool Is Worth It in 2026?</a></h3>
-      <p class="meta">Avatar tools · Updated Aug 2026</p>
-      <p>TL;DR picks for creators, teams and developers — plus a real pricing table and my 1-week hands-on notes across all three free tiers.</p>
+  <!-- Latest comparison -->
+  <section id="latest" class="py-10">
+    <div class="mb-6 flex items-center gap-4">
+      <h2 class="text-2xl font-extrabold tracking-tight sm:text-3xl">Latest comparisons</h2>
+      <div class="h-px flex-1 bg-base-300/60"></div>
+    </div>
+
+    <article class="group card border border-base-300/70 bg-base-200/50 transition-all duration-300 hover:-translate-y-1 hover:border-primary/60 hover:shadow-xl hover:shadow-primary/10">
+      <div class="card-body gap-4 p-7">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="badge badge-primary font-semibold">🛠 Avatar tools</span>
+          <span class="badge badge-outline">Updated Aug 2026</span>
+          <span class="badge badge-outline">~12 min read</span>
+        </div>
+        <h3 class="card-title text-xl leading-snug sm:text-2xl">
+          <a href="/articles/synthesia-vs-heygen-vs-d-id.html" class="transition-colors hover:text-primary">
+            Synthesia vs HeyGen vs D-ID: Which AI Avatar Tool Is Worth It in 2026?
+          </a>
+        </h3>
+        <p class="max-w-2xl leading-relaxed text-base-content/70">
+          TL;DR picks for creators, teams and developers — plus a real pricing table and my 1-week hands-on notes across all three free tiers.
+        </p>
+        <div class="card-actions">
+          <a href="/articles/synthesia-vs-heygen-vs-d-id.html" class="btn btn-primary">
+            Read the comparison <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
     </article>
-    <p class="muted">More articles dropping in a few weeks as we test each tool's free plan end-to-end.</p>
   </section>
 
-  <section class="grid">
-    <article class="card">
-      <h3>🛠 Avatar Tools</h3>
-      <p>Synthesia · HeyGen · D-ID</p>
-      <a href="/articles/synthesia-vs-heygen-vs-d-id.html">View comparison →</a>
-    </article>
-    <article class="card">
-      <h3>🎬 Video Generators</h3>
-      <p>Pictory · InVideo · CapCut · Runway · Pika</p>
-      <p class="muted">Coming soon</p>
-    </article>
-    <article class="card">
-      <h3>🎤 Voice & Dubbing</h3>
-      <p>ElevenLabs · PlayHT · Descript</p>
-      <p class="muted">Coming soon</p>
-    </article>
+  <!-- Category grid -->
+  <section class="py-10">
+    <div class="mb-6 flex items-center gap-4">
+      <h2 class="text-2xl font-extrabold tracking-tight sm:text-3xl">Browse by category</h2>
+      <div class="h-px flex-1 bg-base-300/60"></div>
+    </div>
+
+    <div class="grid gap-5 md:grid-cols-3">
+      <article class="card border border-base-300/70 bg-base-200/50 transition-all duration-300 hover:-translate-y-1 hover:border-primary/60">
+        <div class="card-body gap-4">
+          <span class="text-3xl" aria-hidden="true">🛠</span>
+          <h3 class="card-title">Avatar Tools</h3>
+          <p class="text-base-content/70">Synthesia · HeyGen · D-ID</p>
+          <div class="card-actions mt-auto">
+            <a href="/articles/synthesia-vs-heygen-vs-d-id.html" class="btn btn-outline btn-sm btn-primary-outline">View comparison →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card border-base-300/70 bg-base-200/50">
+        <div class="card-body gap-4">
+          <span class="text-3xl" aria-hidden="true">🎬</span>
+          <h3 class="card-title">Video Generators</h3>
+          <p class="text-base-content/70">Pictory · InVideo · CapCut · Runway · Pika</p>
+          <div class="card-actions mt-auto">
+            <span class="badge badge-outline">Coming soon</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card flex flex-col border-base-300/70 bg-base-200/50">
+        <div class="card-body gap-4">
+          <span class="text-3xl" aria-hidden="true">🎤</span>
+          <h3 class="card-title">Voice &amp; Dubbing</h3>
+          <p class="text-base-content/70">ElevenLabs · PlayHT · Descript</p>
+          <div class="card-actions mt-auto">
+            <span class="badge badge-outline">Coming soon</span>
+          </div>
+        </div>
+      </article>
+    </div>
   </section>
+
 </main>
 
-<footer class="container">
-  <p>© 2026 cmparena.eu.org · <a href="/sitemap.xml">Sitemap</a> ·
-     <em>Some links are affiliate links; we may earn a commission at no extra cost to you.</em></p>
+<footer class="mt-10 border-t border-base-300/60 bg-base-200/40">
+  <div class="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-8 text-sm text-base-content/60 sm:flex-row sm:items-center sm:justify-between">
+    <p>© 2026 CompArena · <a href="/sitemap.xml" class="underline decoration-primary/40 underline-offset-2 hover:text-primary">Sitemap</a></p>
+    <p class="italic sm:text-right">Some links are affiliate links — we may earn a commission at no extra cost to you.</p>
+  </div>
 </footer>
+
 </body>
 </html>
